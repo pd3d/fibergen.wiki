@@ -3,5 +3,5 @@
 ***
 
 * [Collagen Patch](https://github.com/pd3d/fibergen/wiki/Collagen-Patch-Node-Tool)
-   * Installing the Node
+   * [Installing the Node](https://github.com/pd3d/fibergen/wiki/Installation)
 * Collagen Tubes
