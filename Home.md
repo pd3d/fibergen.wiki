@@ -4,6 +4,6 @@ This wiki contains background information on the purpose of this repository, its
 
 ## In this Wiki
 * [Generating Collagen along a Flat Patch](https://github.com/pd3d/fibergen/wiki/Collagen-Patch-Node-Tool)
-   * Installing the Node
+   * [Installing the Node](https://github.com/pd3d/fibergen/wiki/Installation)
 * Generating Collagen along a Tube
 
