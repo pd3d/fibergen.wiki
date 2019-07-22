@@ -99,3 +99,15 @@ This node has a section of parameters that the user can modify to groom the grow
 |Seed|The seed for the jitter, can help prevent geometry intersection|
 |Relax iterations|The number of times the computer will try to make sure no points are too close to each other. More iterations will be more accurate, but create more chaotic results|
 |Twist Amount|The amount of rotation for the cross section to go through along the length of a collagen fiber|
+
+## Attributes
+These attributes are stored in the geometry of the simulation. They can be accessed by wrangle sops inside of the digital asset, specifically in the Patch Solving Section. This is advanced content, and most users will not need to access these attributes.
+
+|Attribute|Data Type|Detail Level|Description|
+|---:|---|---|---|
+|Direction|Vector|Point|The growth direction of the collagen from that point. Initially based off of the Normal of the base grid|
+|currentLength|float|Point|The length of the collagen fiber the point is a part of, at that point|
+|pscale|float|Point|The width of the collagen strand|
+|maxLength|float|Primitive|The maximum length of the collagen strand|
+|currentPrim|int|Detail|The current strand of collagen being grown|
+|currentPt|int|Detail|The last used source point|
