@@ -81,3 +81,21 @@ After creating the geometry, it must be matched to the shape of the object. Ther
 ![Outputs Section](https://i.imgur.com/0RQdjZF.png)
 
 This section simply picks whether to output geometry as conforming or non-conforming.
+
+## Parameters
+
+This node has a section of parameters that the user can modify to groom the growth and shape of the collagen strands.
+
+|Parameter|Descriptions|
+|---:|:---|
+|Non Conforming Geometry|This tickbox tells the solver whether or not the geometry is non-conforming|
+|Collagen Angle|The angle that the collagen will grow by default|
+|Number of Collagen Lines|The number of source points to be scattered|
+|Max Length|The average length of the collagen strands|
+|Length Jitter|The max amount of length offset (+ or -) for a collagen fiber|
+|Collagen Color|The color of the collagen strands|
+|Link Size|The distance between each point in the simulation|
+|Location Jitter Scale|The max distance of the point jitter offset|
+|Seed|The seed for the jitter, can help prevent geometry intersection|
+|Relax iterations|The number of times the computer will try to make sure no points are too close to each other. More iterations will be more accurate, but create more chaotic results|
+|Twist Amount|The amount of rotation for the cross section to go through along the length of a collagen fiber|
