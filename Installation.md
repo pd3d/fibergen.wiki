@@ -1,5 +1,5 @@
 # Installation
-This page covers the basics of how to install the digital asset for the collagen patch creation, as well as how to access it in a Houdini scene.
+This page covers the basics of how to install the digital assets for the collagen patch creation, as well as how to access them in a Houdini scene.
 
 ## Installing a Node
 
@@ -7,4 +7,4 @@ In order to make Houdini aware of the node, you need to copy the contents of the
 
 ## Accessing the Node
 
-The node is a geometry level SOP node, and as such will need to be placed inside of a geometry node. Once inside of a geometry node press the TAB key and search for `grow collagen patch` this will find the new node if installation was finished successfully.
+These nodes are geometry level SOP nodes, and as such they will need to be placed inside of a geometry node. Once inside of a geometry node press the TAB key and search for `grow collagen patch` or for `Collagen Fiber by Fiber` this will find the new node if installation was finished successfully.
