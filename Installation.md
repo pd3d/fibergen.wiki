@@ -1,9 +1,9 @@
 # Installation
-This page covers the basics of how to install the digital asset for the collagen patch creation, as well as how to access it in a houdini scene.
+This page covers the basics of how to install the digital asset for the collagen patch creation, as well as how to access it in a Houdini scene.
 
-## Installing the Node
+## Installing a Node
 
-In order to make houdini aware of the node, you need to copy the contents of the otls folder in this repository into your `user/documents/houdiniX.X/otls` folder. After this you must restart Hoduini for the changes to take effect.
+In order to make Houdini aware of the node, you need to copy the contents of the otls folder in this repository into your `user/documents/houdiniX.X/otls` folder. After this you must restart Hoduini for the changes to take effect.
 
 ## Accessing the Node
 
